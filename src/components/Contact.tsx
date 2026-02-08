@@ -6,7 +6,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 
 const contactInfo = [
-  { icon: Mail, label: "Email Us", value: "info@agrisoilinfo.com" },
+  { icon: Mail, label: "Email Us", value: "@FarmSmart.com" },
   { icon: Phone, label: "Call Us", value: "+1 (555) 123-4567" },
   { icon: Clock, label: "Working Hours", value: "Monday - Friday: 8:00 AM - 6:00 PM\nSaturday: 9:00 AM - 4:00 PM" },
 ];
@@ -61,7 +61,7 @@ export function Contact() {
               </div>
 
               <div className="bg-primary rounded-2xl p-6 text-primary-foreground">
-                <h3 className="text-lg font-bold mb-4">Why Choose AgriSoil Info?</h3>
+                <h3 className="text-lg font-bold mb-4">Why Choose FarmSmart?</h3>
                 <ul className="space-y-3">
                   {whyChoose.map((item, index) => (
                     <li key={index} className="flex items-start gap-2 text-sm">

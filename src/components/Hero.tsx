@@ -1,6 +1,7 @@
 import { ArrowRight, CheckCircle, DollarSign, TrendingUp, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-farm.jpg";
+import { Navigate, useNavigate } from "react-router-dom";
 
 const benefits = [
   { icon: CheckCircle, label: "Reduce Risk" },
@@ -9,6 +10,7 @@ const benefits = [
 ];
 
 export function Hero() {
+  const navigate = useNavigate();
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image */}
@@ -41,7 +43,7 @@ export function Hero() {
 
         {/* CTAs */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16 animate-fade-in-up" style={{ animationDelay: "0.3s" }}>
-          <Button variant="hero" size="xl">
+          <Button variant="hero" size="xl" type="button" onClick={() => navigate("/farm-plan")}>
             Start My Farm Plan
             <ArrowRight className="w-5 h-5" />
           </Button>
